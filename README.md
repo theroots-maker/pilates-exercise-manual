@@ -52,3 +52,4 @@ images/chair/10-pull-up.jpg               images/reformer/10-mermaid.jpg
 ## 研修記録
 
 - [2026-11-06 新入社員 りんりん 研修ミーティング議事録](docs/meetings/2026-11-06-rinrin-training.md)
+- [2026-12-04 りんりん研修・引き継ぎ 進捗報告](docs/meetings/2026-12-04-rinrin-progress-report.md)
